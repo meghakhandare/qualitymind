@@ -1,0 +1,23 @@
+{
+    "test_name": "tests_test_01_valid_login.py_test_valid_login",
+    "status": "failed",
+    "timestamp": "2026-08-09T21:37:13.974672",
+    "environment": {
+        "browser": "browser",
+        "platform": "Windows"
+    },
+    "test": {
+        "url": "https://www.saucedemo.com/"
+    },
+    "failure": {
+        "error_type": "ExceptionChainRepr",
+        "error_category": "LOCATOR_TIMEOUT",
+        "failure_fingerprint": "16547417d21b",
+        "error_message": "page = <Page url='https://www.saucedemo.com/'>\n\n    @pytest.mark.smoke\n    @pytest.mark.login\n    def test_valid_login(page):\n        page.goto(Config.BASE_URL)\n    \n        login_page = LoginPage(page)\n    \n>       login_page.login(VALID_USERNAME, VALID_PASSWORD)\n\ntests\\test_01_valid_login.py:14: \n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\npages\\login_page.py:14: in login\n    self.click(self.locators.LOGIN_BUTTON)\npages\\base_page.py:13: in click\n    self.page.locator(selector).click()\n.venv\\Lib\\site-packages\\playwright\\sync_api\\_generated.py:15543: in click\n    self._sync(\n.venv\\Lib\\site-packages\\playwright\\_impl\\_locator.py:160: in click\n    return await self._frame.click(self._selector, strict=True, **params)\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n.venv\\Lib\\site-packages\\playwright\\_impl\\_frame.py:549: in click\n    await self._channel.send(\"click\", self._timeout, locals_to_params(locals()))\n.venv\\Lib\\site-packages\\playwright\\_impl\\_connection.py:69: in send\n    return await self._connection.wrap_api_call(\n_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _\n\nself = <playwright._impl._connection.Connection object at 0x0000020535184AD0>\ncb = <function Channel.send.<locals>.<lambda> at 0x00000205351658A0>\nis_internal = False, title = None\n\n    async def wrap_api_call(\n        self, cb: Callable[[], Any], is_internal: bool = False, title: str = None\n    ) -> Any:\n        if self._api_zone.get():\n            return await cb()\n        task = asyncio.current_task(self._loop)\n        st: List[inspect.FrameInfo] = getattr(\n            task, \"__pw_stack__\", None\n        ) or inspect.stack(0)\n    \n        parsed_st = _extract_stack_trace_information_from_stack(st, is_internal, title)\n        self._api_zone.set(parsed_st)\n        try:\n            return await cb()\n        except Exception as error:\n>           raise rewrite_error(error, f\"{parsed_st['apiName']}: {error}\") from None\nE           playwright._impl._errors.TimeoutError: Locator.click: Timeout 30000ms exceeded.\nE           Call log:\nE             - waiting for locator(\"#wrong-button\")\n\n.venv\\Lib\\site-packages\\playwright\\_impl\\_connection.py:558: TimeoutError"
+    },
+    "artifacts": {
+        "screenshot": "screenshots\\tests_test_01_valid_login.py_test_valid_login.png",
+        "trace": "traces\\tests_test_01_valid_login.py_test_valid_login.zip",
+        "log": "logs/test_execution.log"
+    }
+}

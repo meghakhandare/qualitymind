@@ -1,0 +1,23 @@
+{
+    "test_name": "tests_test_06_inventory.py_test_add_product",
+    "status": "failed",
+    "timestamp": "2026-08-12T20:00:00",
+    "environment": {
+        "browser": "chromium",
+        "platform": "Windows"
+    },
+    "test": {
+        "url": "https://www.saucedemo.com/inventory.html"
+    },
+    "failure": {
+        "error_type": "TimeoutError",
+        "error_category": "ELEMENT_NOT_VISIBLE",
+        "error_message": "Element is not visible: locator('[data-test=\"add-to-cart-sauce-labs-backpack\"]')",
+        "context": "The product card is present in the DOM, but the Add to Cart button is outside the viewport because a sticky overlay is covering the lower section of the page."
+    },
+    "artifacts": {
+        "screenshot": "screenshots/tests_test_06_inventory.py_test_add_product.png",
+        "trace": "traces/tests_test_06_inventory.py_test_add_product.zip",
+        "log": "logs/test_execution.log"
+    }
+}

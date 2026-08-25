@@ -1,0 +1,135 @@
+{
+    "a91f7c2d11aa": {
+        "failure_category": "LOCATOR_TIMEOUT",
+        "occurrence_count": 7,
+        "total_executions": 20,
+        "first_seen": "2026-08-09T18:30:00",
+        "last_seen": "2026-08-12T17:55:00",
+        "tests": [
+            "tests_test_01_valid_login.py_test_valid_login",
+            "tests_test_02_checkout.py_test_checkout_with_valid_card"
+        ],
+        "error_message": "Locator.click: Timeout 30000ms exceeded. waiting for locator('#login-button')"
+    },
+    "b42d9e8f20bc": {
+        "failure_category": "NETWORK_TIMEOUT",
+        "occurrence_count": 5,
+        "total_executions": 18,
+        "first_seen": "2026-08-10T01:30:00",
+        "last_seen": "2026-08-12T17:30:00",
+        "tests": [
+            "tests_test_08_product_search.py_test_search_product"
+        ],
+        "error_message": "page.goto: Timeout 30000ms exceeded. waiting for load state"
+    },
+    "c73ab1e5f31d": {
+        "failure_category": "ASSERTION_FAILURE",
+        "occurrence_count": 3,
+        "total_executions": 25,
+        "first_seen": "2026-08-10T06:30:00",
+        "last_seen": "2026-08-12T15:30:00",
+        "tests": [
+            "tests_test_10_cart.py_test_cart_total"
+        ],
+        "error_message": "AssertionError: Expected cart total '$59.98', received '$64.98'"
+    },
+    "d84bc2f642e": {
+        "failure_category": "ELEMENT_NOT_VISIBLE",
+        "occurrence_count": 4,
+        "total_executions": 16,
+        "first_seen": "2026-08-10T16:30:00",
+        "last_seen": "2026-08-12T14:30:00",
+        "tests": [
+            "tests_test_06_inventory.py_test_add_product"
+        ],
+        "error_message": "Element is not visible: locator('[data-test=\"add-to-cart\"]')"
+    },
+    "e95cd3a753f": {
+        "failure_category": "STRICT_MODE_VIOLATION",
+        "occurrence_count": 2,
+        "total_executions": 30,
+        "first_seen": "2026-08-10T19:50:00",
+        "last_seen": "2026-08-12T11:50:00",
+        "tests": [
+            "tests_test_12_checkout.py_test_checkout_summary"
+        ],
+        "error_message": "Locator resolved to 2 elements instead of 1"
+    },
+    "f16de4b864a": {
+        "failure_category": "AUTHENTICATION_FAILURE",
+        "occurrence_count": 1,
+        "total_executions": 22,
+        "first_seen": "2026-08-11T02:30:00",
+        "last_seen": "2026-08-11T02:30:00",
+        "tests": [
+            "tests_test_03_session.py_test_authenticated_session"
+        ],
+        "error_message": "Expected authenticated dashboard, received login page"
+    },
+    "g27ef5c975b": {
+        "failure_category": "DATA_SETUP_FAILURE",
+        "occurrence_count": 2,
+        "total_executions": 14,
+        "first_seen": "2026-08-11T07:30:00",
+        "last_seen": "2026-08-12T10:10:00",
+        "tests": [
+            "tests_test_14_orders.py_test_order_history"
+        ],
+        "error_message": "Test data fixture could not locate seeded order ID ORD-10482"
+    },
+    "h38fa6d086c": {
+        "failure_category": "BROWSER_CRASH",
+        "occurrence_count": 1,
+        "total_executions": 40,
+        "first_seen": "2026-08-11T10:50:00",
+        "last_seen": "2026-08-11T10:50:00",
+        "tests": [
+            "tests_test_18_reports.py_test_export_report"
+        ],
+        "error_message": "Target page, context or browser has been closed"
+    },
+    "i49ab7e197d": {
+        "failure_category": "API_500",
+        "occurrence_count": 4,
+        "total_executions": 12,
+        "first_seen": "2026-08-11T14:10:00",
+        "last_seen": "2026-08-12T16:30:00",
+        "tests": [
+            "tests_test_16_api.py_test_create_order"
+        ],
+        "error_message": "POST /api/orders returned HTTP 500 Internal Server Error"
+    },
+    "j50bc8f208e": {
+        "failure_category": "TEST_DATA_MISMATCH",
+        "occurrence_count": 3,
+        "total_executions": 15,
+        "first_seen": "2026-08-11T17:30:00",
+        "last_seen": "2026-08-12T13:30:00",
+        "tests": [
+            "tests_test_20_profile.py_test_update_profile"
+        ],
+        "error_message": "Expected email confirmation banner, but UI displayed validation warning"
+    },
+    "k61cd9a319f": {
+        "failure_category": "PAGE_LOAD_FAILURE",
+        "occurrence_count": 2,
+        "total_executions": 19,
+        "first_seen": "2026-08-11T22:30:00",
+        "last_seen": "2026-08-12T08:30:00",
+        "tests": [
+            "tests_test_05_inventory.py_test_inventory_page"
+        ],
+        "error_message": "Expected URL '/inventory.html', received '/error.html'"
+    },
+    "l72de0b420ag": {
+        "failure_category": "JAVASCRIPT_ERROR",
+        "occurrence_count": 1,
+        "total_executions": 28,
+        "first_seen": "2026-08-12T03:30:00",
+        "last_seen": "2026-08-12T03:30:00",
+        "tests": [
+            "tests_test_22_checkout.py_test_payment_submission"
+        ],
+        "error_message": "TypeError: Cannot read properties of undefined (reading 'paymentToken')"
+    }
+}

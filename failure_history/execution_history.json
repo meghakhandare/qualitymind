@@ -1,0 +1,77 @@
+{
+    "tests_test_01_valid_login.py_test_valid_login": {
+        "total_runs": 20,
+        "passed": 13,
+        "failed": 7
+    },
+    "tests_test_02_checkout.py_test_checkout_with_valid_card": {
+        "total_runs": 18,
+        "passed": 13,
+        "failed": 5
+    },
+    "tests_test_03_session.py_test_authenticated_session": {
+        "total_runs": 22,
+        "passed": 21,
+        "failed": 1
+    },
+    "tests_test_05_inventory.py_test_inventory_page": {
+        "total_runs": 19,
+        "passed": 17,
+        "failed": 2
+    },
+    "tests_test_06_inventory.py_test_add_product": {
+        "total_runs": 16,
+        "passed": 12,
+        "failed": 4
+    },
+    "tests_test_08_product_search.py_test_search_product": {
+        "total_runs": 18,
+        "passed": 13,
+        "failed": 5
+    },
+    "tests_test_10_cart.py_test_cart_total": {
+        "total_runs": 25,
+        "passed": 22,
+        "failed": 3
+    },
+    "tests_test_12_checkout.py_test_checkout_summary": {
+        "total_runs": 30,
+        "passed": 28,
+        "failed": 2
+    },
+    "tests_test_14_orders.py_test_order_history": {
+        "total_runs": 14,
+        "passed": 12,
+        "failed": 2
+    },
+    "tests_test_16_api.py_test_create_order": {
+        "total_runs": 12,
+        "passed": 8,
+        "failed": 4
+    },
+    "tests_test_18_reports.py_test_export_report": {
+        "total_runs": 40,
+        "passed": 39,
+        "failed": 1
+    },
+    "tests_test_20_profile.py_test_update_profile": {
+        "total_runs": 15,
+        "passed": 12,
+        "failed": 3
+    },
+    "tests_test_22_checkout.py_test_payment_submission": {
+        "total_runs": 28,
+        "passed": 27,
+        "failed": 1
+    },
+    "tests_test_23_logout.py_test_logout": {
+        "total_runs": 35,
+        "passed": 35,
+        "failed": 0
+    },
+    "tests_test_24_navigation.py_test_breadcrumb_navigation": {
+        "total_runs": 32,
+        "passed": 30,
+        "failed": 2
+    }
+}
